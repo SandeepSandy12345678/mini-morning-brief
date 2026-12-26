@@ -2,6 +2,14 @@
 
 A small, fact-only pre-market stock briefing app. Traders manage a watchlist of stocks, and the app calculates daily metrics and rule-based flags from end-of-day price data—without advisory language, targets, or predictions.
 
+## Live Demo
+
+- **Frontend (Vercel):** [https://mini-morning-brief-mu-seven.vercel.app](https://mini-morning-brief-mu-seven.vercel.app)
+- **Watchlist page:** [https://mini-morning-brief-mu-seven.vercel.app/watchlist](https://mini-morning-brief-mu-seven.vercel.app/watchlist)
+- **Backend API (Vercel Serverless):** [https://mini-morning-brief-api-chi.vercel.app](https://mini-morning-brief-api-chi.vercel.app) ([`/health`](https://mini-morning-brief-api-chi.vercel.app/health) · [`/brief`](https://mini-morning-brief-api-chi.vercel.app/brief) · [`/instruments`](https://mini-morning-brief-api-chi.vercel.app/instruments))
+
+![Mini Morning Brief demo walkthrough](docs/demo.gif)
+
 ## Stack
 
 - **Web app (`apps/web`)**: Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS v4
