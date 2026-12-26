@@ -10,7 +10,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-20 border-b border-[var(--border)] bg-[var(--paper)]">
-      <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3.5 sm:px-6">
+      <div className="mx-auto flex w-full max-w-[1440px] items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
         <Link
           href="/"
           className="group flex items-center gap-2.5 focus:outline-none"

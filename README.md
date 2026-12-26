@@ -126,7 +126,7 @@ Running the importer twice inserts `0` new rows on the second run.
 - **Raw comparisons, rounded display**: Flag thresholds (`>= 5%`, `>= 2%`, `>= 2.0×`, strictly `>` 20d high / `<` 20d low) are evaluated against unrounded floating-point calculations; display values are formatted afterward with `en-IN` grouping and `tabular-nums`.
 - **Database-level constraints**: PostgreSQL enforces `NUMERIC(12, 2)`, positive prices, `high >= low`, `open`/`close` range checks, composite primary keys, and foreign keys—backing up application validation.
 - **Watchlist seeding**: `--seed-watchlist-if-empty` populates the initial watchlist only when it has 0 rows, so a fresh deployment shows a working brief immediately without re-adding stocks you later removed on re-import.
-- **Editorial, low-noise UI**: Designed as a calm pre-market reading sheet (warm paper surface, `Newsreader` + `IBM Plex Sans` + `IBM Plex Mono`, hairline rules, semantic level colors only for flags/moves) rather than dense dashboard clutter.
+- **Editorial, low-noise UI**: Designed as a calm pre-market reading sheet (warm paper surface, web-safe `Georgia` + `Segoe UI` / system sans + monospace font stack, hairline rules, semantic level colors only for flags/moves) rather than dense dashboard clutter.
 - **Optional extras included**:
   1. Trading-day date switcher on the brief page (constrained to dates that exist in the database).
   2. Compact sector summary strip at the top of the brief (up / down / flat counts per sector).

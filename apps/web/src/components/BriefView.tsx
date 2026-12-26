@@ -13,11 +13,15 @@ type FilterKey = "all" | "critical" | "caution" | "info" | "clear" | "low_histor
 
 function BriefSkeleton() {
   return (
-    <div className="space-y-3" aria-busy="true" aria-label="Loading morning brief">
-      {[1, 2, 3].map((idx) => (
+    <div
+      className="grid grid-cols-1 gap-3.5 xl:grid-cols-2"
+      aria-busy="true"
+      aria-label="Loading morning brief"
+    >
+      {[1, 2, 3, 4].map((idx) => (
         <div
           key={idx}
-          className="h-40 animate-pulse rounded-[5px] border border-[var(--border)] bg-[var(--surface)]"
+          className="h-44 animate-pulse rounded-[5px] border border-[var(--border)] bg-[var(--surface)]"
         />
       ))}
     </div>
@@ -268,7 +272,7 @@ export function BriefView() {
           </div>
 
           <div
-            className={`space-y-3 transition-opacity ${
+            className={`grid grid-cols-1 gap-3.5 transition-opacity xl:grid-cols-2 ${
               loading ? "opacity-60" : "opacity-100"
             }`}
           >

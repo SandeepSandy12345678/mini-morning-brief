@@ -51,7 +51,7 @@ export function BriefCard({ item }: { item: BriefItem }) {
 
   return (
     <article
-      className={`rounded-[5px] border border-l-[3px] border-[var(--border)] ${accent} bg-[var(--surface)] transition-colors hover:border-[var(--border-strong)]`}
+      className={`flex h-full flex-col rounded-[5px] border border-l-[3px] border-[var(--border)] ${accent} bg-[var(--surface)] transition-colors hover:border-[var(--border-strong)]`}
     >
       {/* Header: ticker, company, sector, flags */}
       <div className="flex flex-col gap-2.5 px-4 pt-4 pb-3 sm:flex-row sm:items-start sm:justify-between sm:px-5">
@@ -166,7 +166,7 @@ export function BriefCard({ item }: { item: BriefItem }) {
       </div>
 
       {/* Plain factual template sentence */}
-      <div className="border-t border-[var(--border-subtle)] px-4 py-3 sm:px-5">
+      <div className="mt-auto border-t border-[var(--border-subtle)] px-4 py-3 sm:px-5">
         <p className="text-[13.5px] leading-relaxed text-[var(--ink)]">
           {item.sentence}
         </p>
