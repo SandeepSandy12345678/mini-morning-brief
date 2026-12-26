@@ -53,6 +53,13 @@ textarea {
   font-family: inherit;
 }
 
+a,
+button:not(:disabled),
+select:not(:disabled),
+[role="button"]:not([aria-disabled="true"]) {
+  cursor: pointer;
+}
+
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
