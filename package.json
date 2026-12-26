@@ -1,0 +1,21 @@
+{
+  "name": "mini-morning-brief",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Fact-only pre-market stock brief built with Python, PostgreSQL, Express/TypeScript, and Next.js.",
+  "scripts": {
+    "db:migrate": "npm --prefix apps/api run db:migrate",
+    "dev:api": "npm --prefix apps/api run dev",
+    "dev:web": "npm --prefix apps/web run dev",
+    "build:api": "npm --prefix apps/api run build",
+    "build:web": "npm --prefix apps/web run build",
+    "build": "npm run build:api && npm run build:web",
+    "test:api": "npm --prefix apps/api test",
+    "test:importer": "python -m unittest discover -s importer/tests -p \"test_*.py\" -v",
+    "test": "npm run test:importer && npm run test:api",
+    "typecheck": "npm --prefix apps/api run typecheck && npm --prefix apps/web run typecheck"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
