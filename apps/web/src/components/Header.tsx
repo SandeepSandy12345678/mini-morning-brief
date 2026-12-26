@@ -30,7 +30,7 @@ export function Header() {
             </svg>
           </span>
           <div className="leading-none">
-            <span className="font-serif text-lg font-medium tracking-[-0.015em] text-[var(--ink)] sm:text-[1.2rem]">
+            <span className="text-[16px] font-semibold tracking-[-0.015em] text-[var(--ink)]">
               Mini Morning Brief
             </span>
           </div>

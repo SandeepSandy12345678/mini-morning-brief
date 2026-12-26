@@ -101,12 +101,9 @@ export function WatchlistView() {
   return (
     <div className="space-y-5">
       {/* Header */}
-      <section className="flex flex-col gap-3 border-b border-[var(--border)] pb-5 sm:flex-row sm:items-end sm:justify-between">
+      <section className="flex flex-col gap-3 border-b border-[var(--border)] pb-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <p className="font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-[var(--ink-muted)]">
-            Instruments · Watchlist management
-          </p>
-          <h1 className="mt-1 font-serif text-3xl font-normal tracking-[-0.02em] text-[var(--ink)] sm:text-[2.2rem]">
+          <h1 className="text-2xl font-semibold tracking-[-0.02em] text-[var(--ink)] sm:text-[1.75rem]">
             Watchlist
           </h1>
           <p className="mt-1 text-sm text-[var(--ink-secondary)]">
@@ -114,7 +111,7 @@ export function WatchlistView() {
             {latestDate && (
               <>
                 {" · "}Data as of{" "}
-                <span className="font-mono text-[13px] font-medium text-[var(--ink)]">
+                <span className="font-medium text-[var(--ink)]">
                   {formatDateShort(latestDate)}
                 </span>
               </>
@@ -202,7 +199,7 @@ export function WatchlistView() {
           <div className="hidden overflow-hidden rounded-[5px] border border-[var(--border)] bg-[var(--surface)] sm:block">
             <table className="w-full border-collapse text-left">
               <thead>
-                <tr className="border-b border-[var(--border)] bg-[var(--surface-subtle)] font-mono text-[11px] font-medium uppercase tracking-[0.05em] text-[var(--ink-muted)]">
+                <tr className="border-b border-[var(--border)] bg-[var(--surface-subtle)] text-xs font-semibold text-[var(--ink-secondary)]">
                   <th className="px-4 py-2.5">Symbol</th>
                   <th className="px-4 py-2.5">Company</th>
                   <th className="px-4 py-2.5">Sector</th>

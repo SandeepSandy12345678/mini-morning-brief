@@ -27,13 +27,13 @@ export function RangeBar({ low20d, high20d, close }: RangeBarProps) {
   return (
     <div className="space-y-1.5">
       <div
-        className="relative h-2 w-full rounded-[2px] bg-[#ECE8DF]"
+        className="relative h-2 w-full rounded-[2px] bg-[#e5e7eb]"
         role="img"
         aria-label={`Close ${formatInr(close)} compared to prior 20-day close range ${formatInr(low20d)} to ${formatInr(high20d)}`}
       >
         {/* Prior 20-day close band */}
         <div
-          className="absolute top-0 bottom-0 rounded-[2px] bg-[#CFC8B9]"
+          className="absolute top-0 bottom-0 rounded-[2px] bg-[#cbd2dc]"
           style={{
             left: `${bandStartPct}%`,
             width: `${Math.min(100 - bandStartPct, bandWidthPct)}%`,

@@ -110,34 +110,31 @@ export function BriefView() {
 
   return (
     <div className="space-y-5">
-      {/* Masthead date heading + date picker */}
-      <section className="flex flex-col gap-4 border-b border-[var(--border)] pb-5 sm:flex-row sm:items-end sm:justify-between">
+      {/* Date heading + date picker */}
+      <section className="flex flex-col gap-3 border-b border-[var(--border)] pb-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <p className="font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-[var(--ink-muted)]">
-            Pre-market brief · Fact-only summary
-          </p>
-          <h1 className="mt-1 font-serif text-3xl font-normal tracking-[-0.02em] text-[var(--ink)] sm:text-[2.2rem]">
+          <h1 className="text-2xl font-semibold tracking-[-0.02em] text-[var(--ink)] sm:text-[1.75rem]">
             {data ? data.displayDate : "Morning Brief"}
           </h1>
           <p className="mt-1 text-sm text-[var(--ink-secondary)]">
             {data ? (
               <>
                 Data as of{" "}
-                <span className="font-mono text-[13px] font-medium text-[var(--ink)]">
+                <span className="font-medium text-[var(--ink)]">
                   {data.displayDate}
                 </span>
                 {data.date !== data.latestDate && (
                   <button
                     type="button"
                     onClick={() => handleDateChange(data.latestDate)}
-                    className="ml-2.5 text-xs font-medium underline decoration-[var(--border-strong)] underline-offset-4 hover:text-[var(--ink)]"
+                    className="ml-2.5 text-xs font-medium text-[var(--info)] underline underline-offset-4 hover:opacity-80"
                   >
-                    Jump to latest ({formatDateShort(data.latestDate)})
+                    Back to latest ({formatDateShort(data.latestDate)})
                   </button>
                 )}
               </>
             ) : (
-              "Daily end-of-day price facts and rule-based flags for your watchlist."
+              "End-of-day price facts and rule-based flags for your watchlist."
             )}
           </p>
         </div>

@@ -1,48 +1,56 @@
 @import "tailwindcss";
 
 :root {
-  --paper: #f6f4ef;
+  --paper: #f6f7f9;
   --surface: #ffffff;
-  --surface-subtle: #fbf9f5;
-  --border: #e3dfd6;
-  --border-subtle: #eeebe4;
-  --border-strong: #cfc9bc;
-  --ink: #1a1916;
-  --ink-secondary: #5c5850;
-  --ink-muted: #847e73;
+  --surface-subtle: #f9fafb;
+  --border: #e2e6ec;
+  --border-subtle: #edf0f4;
+  --border-strong: #cbd2dc;
+  --ink: #111827;
+  --ink-secondary: #4b5563;
+  --ink-muted: #6b7280;
 
-  --up: #15623a;
-  --down: #a61b1b;
+  --up: #0f7648;
+  --down: #b42318;
 
-  --critical: #a61b1b;
-  --critical-bg: #fdf2f2;
-  --critical-border: #efc3c3;
+  --critical: #b42318;
+  --critical-bg: #fef3f2;
+  --critical-border: #fecdca;
 
-  --caution: #8c510a;
-  --caution-bg: #fef7e8;
-  --caution-border: #ecd19a;
+  --caution: #a15206;
+  --caution-bg: #fffaeb;
+  --caution-border: #fedf89;
 
-  --info: #1d4e7a;
-  --info-bg: #f0f5fa;
-  --info-border: #bdd4e8;
+  --info: #175cd3;
+  --info-bg: #eff8ff;
+  --info-border: #b2ddff;
 
-  --font-sans: "Lucida Sans", "Lucida Sans Unicode", "Lucida Grande", Arial, sans-serif;
-  --font-serif: "Lucida Sans", "Lucida Sans Unicode", "Lucida Grande", Arial, sans-serif;
-  --font-mono: "Lucida Sans", "Lucida Sans Unicode", "Lucida Grande", Arial, sans-serif;
+  --ui-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-sans: var(--ui-font);
+  --font-serif: var(--ui-font);
+  --font-mono: var(--ui-font);
 }
 
 @theme {
-  --font-sans: "Lucida Sans", "Lucida Sans Unicode", "Lucida Grande", Arial, sans-serif;
-  --font-serif: "Lucida Sans", "Lucida Sans Unicode", "Lucida Grande", Arial, sans-serif;
-  --font-mono: "Lucida Sans", "Lucida Sans Unicode", "Lucida Grande", Arial, sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
 html,
 body {
   background-color: var(--paper);
   color: var(--ink);
-  font-family: "Lucida Sans", "Lucida Sans Unicode", "Lucida Grande", Arial, sans-serif;
+  font-family: var(--ui-font);
   -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
 }
 
 .tabular-nums {
