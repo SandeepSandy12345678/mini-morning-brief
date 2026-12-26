@@ -244,7 +244,9 @@ describe("buildFactualSentence", () => {
 describe("buildBrief ordering and sector summary", () => {
   it("orders by highest flag level (critical > caution > info > none), then largest absolute move", () => {
     // Prior 20 closes alternate 99..101 so a 100.5 close stays inside [99, 101] with no 20d high flag.
-    const baseCloses = Array.from({ length: 20 }, (_, i) => (i % 2 === 0 ? 99 : 101));
+    const baseCloses: number[] = Array.from({ length: 20 }, (_, i) =>
+      i % 2 === 0 ? 99 : 101
+    );
     // Ensure index 19 (previous day close) is 100 for simple % math.
     baseCloses[19] = 100;
     const baseVolumes = Array(20).fill(100_000);
