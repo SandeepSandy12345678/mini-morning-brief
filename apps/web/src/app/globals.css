@@ -28,13 +28,13 @@
 
   --font-sans: "Lucida Sans", "Lucida Sans Unicode", "Lucida Grande", Arial, sans-serif;
   --font-serif: "Lucida Sans", "Lucida Sans Unicode", "Lucida Grande", Arial, sans-serif;
-  --font-mono: "Lucida Console", "SFMono-Regular", Consolas, Menlo, monospace;
+  --font-mono: "Lucida Sans", "Lucida Sans Unicode", "Lucida Grande", Arial, sans-serif;
 }
 
 @theme {
   --font-sans: "Lucida Sans", "Lucida Sans Unicode", "Lucida Grande", Arial, sans-serif;
   --font-serif: "Lucida Sans", "Lucida Sans Unicode", "Lucida Grande", Arial, sans-serif;
-  --font-mono: "Lucida Console", "SFMono-Regular", Consolas, Menlo, monospace;
+  --font-mono: "Lucida Sans", "Lucida Sans Unicode", "Lucida Grande", Arial, sans-serif;
 }
 
 html,
